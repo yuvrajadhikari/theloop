@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+/* Loop — same design system as humanintheloop.co.in (see BRAND.md) */
+
+@theme inline {
+  /* surfaces */
+  --color-bg: #FAFAF8;
+  --color-surface: #F1F1ED;
+  --color-paper: #FFFFFF;
+  --color-ink: #0A0A0A;
+  --color-ink-raised: #161614;
+  --color-line: #E5E5DF;
+
+  /* text hierarchy */
+  --color-ink-soft: #45453F;
+  --color-muted: #71716A;
+
+  /* the one accent — never on two elements in one composition */
+  --color-accent: #F5A623;
+  --color-accent-deep: #D98E0F;
+  --color-accent-tint: #FEF4E1;
+
+  /* semantic states (Loop-specific additions: approval queue etc.) */
+  --color-ok: #2E7D4F;
+  --color-ok-tint: #E7F3EC;
+  --color-wait: #B45309;
+  --color-wait-tint: #FDF0DD;
+
+  /* type */
+  --font-display: var(--font-bricolage);
+  --font-body: var(--font-instrument);
+
+  --text-display-xl: clamp(3.25rem, 7.5vw, 7rem);
+  --text-display-lg: clamp(2.25rem, 4.5vw, 4rem);
+  --text-display-md: clamp(1.5rem, 2.5vw, 2.25rem);
+
+  --tracking-eyebrow: 0.22em;
+  --radius-card: 1.25rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: var(--color-ink);
+}
+
+h1, h2, h3, h4 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
